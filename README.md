@@ -4,6 +4,11 @@ API REST feita em Spring Boot para gerenciar o calendário de eventos de uma atl
 
 Projeto criado como exercício prático de CRUD com Spring Data JPA, explorando relacionamentos entre entidades (`@ManyToOne`), enums mapeados no banco e separação em camadas (Controller, Service, Repository).
 
+##Visualização
+Foi feito um pequeno html para visualização e manipulação do CRUD
+
+<img width="1888" height="901" alt="image" src="https://github.com/user-attachments/assets/ccad8f09-ef69-473c-bd8b-fbaa44b0de2e" />
+<img width="1865" height="897" alt="image" src="https://github.com/user-attachments/assets/d922a628-1c42-4aba-bbbf-4cad34b7a668" />
 
 
 ## Modelo de dados
